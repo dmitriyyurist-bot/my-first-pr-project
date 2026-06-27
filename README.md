@@ -14,3 +14,7 @@ This repo exists to demonstrate a simple, end-to-end GitHub workflow:
 ## Usage
 
 There isn't much "usage" yet — this is intentionally minimal.
+
+## License
+
+This project has no license specified yet. Add a `LICENSE` file if you intend to share or reuse this code.
